@@ -9,6 +9,7 @@
 // Nothing begs for a laugh with wordplay or cute spelling.
 // Short sentences give the speaker total, unbothered confidence.
 // The whole thing should read like a memo nobody dares to appeal.
+// Patience lets a quiet sentence arrive exactly when it means to.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry = "Auto-reply: My human is on vacation. I have taken his chair, his bed, and his title. He may reapply for all three upon return.";
